@@ -3,6 +3,9 @@
 ##
 ## Get latest from https://github.com/github/gitignore/blob/main/VisualStudio.gitignore
 
+## Rider files will not be checked in for this purpose, we want to keep the repo as clean as possible, because many people will be using it.
+.idea/
+
 # User-specific files
 *.rsuser
 *.suo
